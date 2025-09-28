@@ -1,0 +1,7 @@
+*__pycache__*
+
+*.cf
+
+func.vcd
+
+my_fir_tb_test.vhdl
