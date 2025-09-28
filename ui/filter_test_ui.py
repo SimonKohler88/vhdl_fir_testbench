@@ -10,7 +10,7 @@ from matplotlib.backends.backend_qt5agg import FigureCanvasQTAgg, NavigationTool
 from matplotlib.figure import Figure
 import matplotlib.image as mpimg
 
-from direct_form.fir_test_bench.ui.test_ui import TestWidget
+from .test_ui import TestWidget
 
 
 class MainFilterTestWidget(QWidget):
